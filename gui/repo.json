@@ -1,0 +1,24 @@
+{
+  "name": "VibeGuard",
+  "slug": "vibeguard",
+  "repo": "https://github.com/Gladson-K/vibeguard",
+  "tagline": "Edge vibration anomaly monitor",
+  "description": "Edge vibration anomaly monitor for workshops, pump houses and farms.",
+  "version": "2.0.0",
+  "stack": [
+    "Python",
+    "Node",
+    "Docker",
+    "Edge"
+  ],
+  "safety": null,
+  "checks": [
+    "make test-v1",
+    "docker compose config"
+  ],
+  "links": {
+    "Repository": "https://github.com/Gladson-K/vibeguard",
+    "README": "https://github.com/Gladson-K/vibeguard#readme"
+  },
+  "footer": "Read-only local console \u00b7 synthetic/demo data only"
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "auc": 1.0,
+    "params": 674,
+    "latent": 2,
+    "hidden": 12,
+    "act": 1
+  },
+  {
+    "auc": 1.0,
+    "params": 699,
+    "latent": 3,
+    "hidden": 12,
+    "act": 1
+  },
+  {
+    "auc": 1.0,
+    "params": 890,
+    "latent": 2,
+    "hidden": 16,
+    "act": 1
+  },
+  {
+    "auc": 1.0,
+    "params": 956,
+    "latent": 4,
+    "hidden": 16,
+    "act": 1
+  }
+]
