@@ -20,5 +20,14 @@
     "Repository": "https://github.com/Gladson-K/vibeguard",
     "README": "https://github.com/Gladson-K/vibeguard#readme"
   },
-  "footer": "Read-only local console \u00b7 synthetic/demo data only"
+  "footer": "Read-only local console · synthetic/demo data only",
+  "domain": "Embedded & Edge",
+  "accent": "#7dd3c7",
+  "use_cases": [
+    "Detect abnormal vibration patterns in small workshop machines.",
+    "Evaluate TinyML anomaly models on edge telemetry.",
+    "Demonstrate an end-to-end sensor-to-dashboard monitoring stack."
+  ],
+  "quick_start": "make up",
+  "models": []
 }
